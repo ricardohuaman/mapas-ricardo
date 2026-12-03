@@ -5,9 +5,11 @@ Mapas hechos con Python (geopandas, folium, rasterio, rasterstats) sobre dos tem
 - los **compromisos abiertos en espacios de diálogo** del Estado peruano (junio de 2026), en todo el país;
 - la **población estimada de Puno** por distrito en 2000 y 2020, a partir de la grilla de WorldPop.
 
+**Ver el tablero: https://ricardohuaman.github.io/mapas-ricardo/**
+
 ## El tablero
 
-[`index.html`](index.html) reúne todo en una sola página: cuatro cifras clave y cuatro mapas interactivos, uno debajo del otro, con OpenStreetMap de fondo.
+[`index.html`](index.html), publicado en https://ricardohuaman.github.io/mapas-ricardo/, reúne todo en una sola página: cuatro cifras clave y cuatro mapas interactivos, uno debajo del otro, con OpenStreetMap de fondo.
 
 1. **Dónde están los compromisos:** un punto por compromiso. Al hacer clic en un punto se ve el caso, la región y el tipo de compromiso.
 2. **Dónde se concentran:** mapa de calor de esos mismos puntos.
@@ -73,7 +75,7 @@ Con estas correcciones, los 506 compromisos aparecen en el mapa. La coropleta cu
 
 ### Al ver los mapas
 
-- **Con doble clic, el fondo sale bloqueado.** Si un `.html` se abre así (`file://`), OpenStreetMap rechaza el fondo con un error 403 ("Access blocked"). Para verlo en tu equipo, usa `python scripts/ver_mapa.py`. Publicado en GitHub Pages, el fondo carga sin ese paso.
+- **Con doble clic, el fondo sale bloqueado.** Si un `.html` se abre así (`file://`), OpenStreetMap rechaza el fondo con un error 403 ("Access blocked"). Para verlo en tu equipo, usa `python scripts/ver_mapa.py`. En el [enlace publicado](https://ricardohuaman.github.io/mapas-ricardo/) el fondo carga sin ese paso.
 
 ## Cómo se calculó la población por distrito
 
